@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riru · magical birthday</title>
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- floating glowing particles container (filled by JS) -->
+  <div id="glow-particles-container"></div>
+
+  <!-- MUSIC TOGGLE -->
+  <div class="music-toggle" id="musicToggle">
+    <i class="fas fa-music"></i> <span>Music off</span>
+  </div>
+  <audio id="bgMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- top area: countdown / cake -->
+  <div class="top-magic" id="topMagic"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1 class="typewriter" id="typewriter"></h1>
+    <p class="fade-sub">To my favorite person, may your day be as special as your smile.
+      <br>To the most beautiful person inside and out Happy birthday! <br>You are my biggest inspiration and my forever love.
+    </p>
+  </section>
+
+  <!-- CARDS -->
+  <div class="cards-section">
+    <div class="glass-card"><i class="fas fa-feather-alt"></i> You are the reason I smile every day</div>
+    <div class="glass-card"><i class="fas fa-star"></i> Stay blessed, my dear Riru ❤️</div>
+    <div class="glass-card"><i class="fas fa-sun"></i> May this year bring you happiness and success😊</div>
+  </div>
+
+  <!-- PHOTO GALLERY (placeholders) -->
+  <div class="gallery" id="gallery">
+    <div class="photo"><img src="pic1.jpeg" alt="mountain lake" loading="lazy"></div>
+    <div class="photo"><img src="pic2.jpeg" alt="valley" loading="lazy"></div>
+    <div class="photo"><img src="pic3.jpeg" alt="deer" loading="lazy"></div>
+    <div class="photo"><img src="pic4.jpeg" alt="flower" loading="lazy"></div>
+  </div>
+
+  <!-- SURPRISE BUTTON -->
+  <div class="surprise-wrapper">
+    <button class="glow-btn" id="surpriseBtn">Click for a Surprise 🎁</button>
+  </div>
+
+  <!-- INTERACTIVE CAKE SECTION (candle click to blow) -->
+  <div class="cake-interactive">
+    <div class="cake-glass">
+      <i class="fas fa-birthday-cake"></i>
+      <div class="candle-wrapper">
+        <i class="fas fa-fire flame" id="flame"></i>
+      </div>
+      <div class="cake-message" id="cakeMessage">gently click the candle ✨</div>
+    </div>
+  </div>
+
+  <!-- SURPRISE MODAL -->
+  <div class="modal" id="surpriseModal">
+    <div class="modal-content">
+      <p>✨ You are truly special, Riru. ✨ Love You So Soooo Much ❤️❤️</p>
+      <button class="close-modal" id="closeModal">💫 close</button>
+    </div>
+  </div>
+
+  <footer>with gentle magic · for Riru ❤️😊</footer>
+
+  <!-- hidden canvas for confetti -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
